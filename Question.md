@@ -10,7 +10,7 @@ Jika saya membuatnya semua logika jadi satu itu akan sangat sulit kodenya untuk 
 ### 2. Logic
 Mungkin kalian penasaran juga mengapa logikanya hampir semua otomatis dari installasi dan juga penggunaan tools!!
 
-Semua ini saya buat untuk kemudahan pengguna termasuk saya, kalian pastinya tidak akan asing dengan istilah use, set, run, dll, karena supaya kalian tidak bingung perintahnya apa saja yaa🤔 tinggal ketik help maka semua input yang ada akan muncul😅, bahkan kalian cukup ketik use <name module> untuk menggunakannya, ga perlu repot harus hafalin path ketik path lengkap😁.
+Semua ini saya buat untuk kemudahan pengguna termasuk saya, kalian pastinya tidak akan asing dengan istilah use, set, run, dll, karena supaya kalian tidak bingung perintahnya apa saja yaa🤔 tinggal ketik help maka semua input yang ada akan muncul😅, bahkan kalian cukup ketik contoh: use A untuk menggunakan modul, ga perlu repot harus hafalin path atau ketik path lengkap😁.
 
 ### 3. Language Tools
 Kenapa bahasa utama yang di gunakan Python?
