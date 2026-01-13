@@ -6,7 +6,10 @@ Saya biasa menggunakan tools sebelah yaitu MSF dan menggunakannya untuk keperlua
 
 Jadi dengan itu saya kepikiran untuk membuat tools sendiri dengan logika yang hampir semua sama dengan MSF, dengan alasan saya suka bahwa logika seperti ini itu mudah untuk di explore fungsi fungsi di dalamnya.
 
-# Question
+## Explanation
+Kalo kalian mencari penjelasan singkat Cyber-Pentest, kalian bisa ke [[Explanation]] siapa tau ini menghilangkan rasa penasaran kalian😁.
+
+## Question
 Jika kalian membingungkan sesuatu atau ada pertanyaan coba liat dulu halaman [[Question]] siapa tau pertanyaan anda ada di situ😁.
 
 # CATATAN:
