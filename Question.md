@@ -27,4 +27,4 @@ Apakah hanya bisa bahasa Python bisa ikut berkontribusi?
 
 Jawabannya sangat bisa, Python adalah bahasa core Cyber-Pentest, jadi jika mau ikut berkontribusi sangat bisa, mau itu hanya melaporkan bug, tambah modul, tambah fitur, dll. Buat contributor ini pintu terbuka sangat lebar siap menerima semua orang meski hanya bisa bahasa Python.
 
-Ini link mengarah ke panduannya: [Contribute](https://github.com/Proot9/Cyber-Pentest/main/CONTRIBUTING.md)
+Ini link mengarah ke panduannya: [Contribute](https://github.com/Proot9/Cyber-Pentest/blob/main/CONTRIBUTING.md)
