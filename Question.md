@@ -1,30 +1,30 @@
 # Specific questions
-Saya kepikiran bahwa mungkin kalian bertanya mengapa Cyber-Pentest itu struktur foldernya mirip dengan MSF dll.
-Saya akan menjawab sedatail mungkin kenapa ini terjadi!
+I thought you might be wondering why Cyber-Pentest's folder structure is similar to MSF, etc.
+I'll explain in as much detail as possible why this is the case!
 
-### 1. Struktur
-Iya, kalian ga salah bahwa struktur foldernya mirip, karena ini kemudahan untuk update, upgrade, dan maintenance. Saya sengaja membuat seperti itu bukan berarti meniru tapi lebih ke optimalisasi ukuran file & kecepatan.
+### 1. Structure
+Yes, you're right, the folder structure is similar, as it makes it easier to update, upgrade, and maintain. I did it that way, not to copy, but rather to optimize file size and speed.
 
-Jika saya membuatnya semua logika jadi satu itu akan sangat sulit kodenya untuk di baca dan juga jika ada error spesifik maka semuanya ikut mati.
+If I make all the logic in one it will be very difficult to read the code and also if there is a specific error then everything will die.
 
 ### 2. Logic
-Mungkin kalian penasaran juga mengapa logikanya hampir semua otomatis dari installasi dan juga penggunaan tools!!
+Maybe you are also curious why the logic is almost all automatic from the installation and also the use of tools!!
 
-Semua ini saya buat untuk kemudahan pengguna termasuk saya, kalian pastinya tidak akan asing dengan istilah use, set, run, dll, karena supaya kalian tidak bingung perintahnya apa saja yaa🤔 tinggal ketik help maka semua input yang ada akan muncul😅, bahkan kalian cukup ketik contoh: use A untuk menggunakan modul, ga perlu repot harus hafalin path atau ketik path lengkap😁.
+I made all of this for the convenience of users including me, you will definitely be familiar with the terms use, set, run, etc., so that you are not confused about what the commands are 🤔 just type help then all the existing input will appear 😅, you can even just type an example: use A to use the module, no need to bother memorizing the path or typing the full path 😁.
 
 ### 3. Language Tools
-Kenapa bahasa utama yang di gunakan Python?
+Why is Python the main language used?
 
-Python itu bahasa yang sangat populer, mudah di baca, dan cepat. Banyak sekali orang paling bisa hanya Python, dan itu bagus supaya semua orang bisa riview kodenya, atau jika ada yang ingin berkontribusi juga sangat bisa di lakukan, Python bahasa yang sangat fleksibel apa lagi untuk kegunaan tools seperti Cyber-Pentest ini sangat berguna sekali.
+Python is a very popular, easy-to-read, and fast language. Many people only know Python, which is great for reviewing code, and contributing to it is also very possible. Python is a very flexible language, especially for tools like Cyber-Pentest.
 
 ### 4. Update Tools
-Mungkin kalian pikir setiap ada update versi baru kalian harus install ulang??
+Maybe you think that every time there is a new version update, you have to reinstall it.??
 
-Itu bahkan saya hilangkan, jika ada update versi baru maka setiap kalian menjalankan Cyber-Pentest akan muncul otomatis notifikasi di banner dan kalian cukup ikuti perintah di notif nanti dia akan update secara otomatis😋.
+I even removed it, if there is a new version update then every time you run Cyber-Pentest a notification will automatically appear in the banner and you just follow the instructions in the notification later it will update automatically😋.
 
 ### 5. Contributing
-Apakah hanya bisa bahasa Python bisa ikut berkontribusi?
+Can only Python language contribute?
 
-Jawabannya sangat bisa, Python adalah bahasa core Cyber-Pentest, jadi jika mau ikut berkontribusi sangat bisa, mau itu hanya melaporkan bug, tambah modul, tambah fitur, dll. Buat contributor ini pintu terbuka sangat lebar siap menerima semua orang meski hanya bisa bahasa Python.
+The answer is absolutely possible, Python is the core language of Cyber-Pentest, so if you want to contribute, you can, whether it's just reporting bugs, adding modules, adding features, etc. For contributors, the door is wide open and ready to accept everyone, even if they only know Python.
 
-Ini link mengarah ke panduannya: [Contribute](https://github.com/Proot9/Cyber-Pentest/blob/main/CONTRIBUTING.md)
+Here is a link to the guide: [Contribute](https://github.com/Proot9/Cyber-Pentest/blob/main/CONTRIBUTING.md)
