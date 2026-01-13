@@ -1,16 +1,18 @@
-# CERITA & SAPAAN
+# STORY & GREETINGS
 
-Halo!, Saya hanya ingin bercerita bahwa tools ini di buat karena kebingungan saya sendiri menggunakan tools buatan orang lain😅
+Hello!, I just want to tell you that this tool was created because I was confused about using tools made by other people😅
 
-Saya biasa menggunakan tools sebelah yaitu MSF dan menggunakannya untuk keperluan Bug Bounty dll, tapi saya mengalami kesulitan yaitu berat, dan juga setiap ingin menggunakan mudul selalu harus mamasukan path yang lengkap bagi saya itu membingungkan😵‍💫
+I usually use the other tool, namely MSF, and use it for Bug Bounty purposes, etc., but I have serious difficulties, namely, and also every time I want to use a module, I always have to enter the complete path, which is confusing for me😵‍💫.
 
-Jadi dengan itu saya kepikiran untuk membuat tools sendiri dengan logika yang hampir semua sama dengan MSF, dengan alasan saya suka bahwa logika seperti ini itu mudah untuk di explore fungsi fungsi di dalamnya.
+So with that, I thought about making my own tool with logic that is almost the same as MSF, because I like that this kind of logic makes it easy to explore the functions in it.
 
 ## Explanation
-Kalo kalian mencari penjelasan singkat Cyber-Pentest, kalian bisa ke [[Explanation]] siapa tau ini menghilangkan rasa penasaran kalian😁.
+If you are looking for a brief explanation of Cyber-Pentest, you can go to [[Explanation]] Who knows, this might satisfy your curiosity😁.
 
 ## Question
-Jika kalian membingungkan sesuatu atau ada pertanyaan coba liat dulu halaman [[Question]] siapa tau pertanyaan anda ada di situ😁.
+If you are confused about something or have questions, try looking at the page first [[Question]] who knows, maybe your question is there😁.
 
-# CATATAN:
-Ini semua bukan bermaksud mengkritik, merendahkan, menyaingi, atau menjelekkan. Saya sebagai pemilik repo Cyber-Pentest menciptakan kemudahan untuk semua pengguna, saya berharap dengan saya publikasikan tools ini para calon contributor dan pengguna bisa ikut berkontribusi untuk memperkuat tools ini. Semoga kalian yang merasa kesulitan seperti apa yang saya alami, dengan adanya Cyber-Pentest bisa membantu kalian semua, Terima kasih.
+## NOTES:
+This is not meant to criticize, belittle, compete, or denigrate. As the owner of the Cyber-Pentest repo, I aim to create convenience for all users. I hope that by publishing this tool, potential contributors and users will contribute to its improvement. I hope that Cyber-Pentest can help those of you experiencing the same difficulties I experienced.
+
+Thank You😊
