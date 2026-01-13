@@ -1,11 +1,11 @@
 # Cyber-Pentest Explained
-Cyber-Pentest di ciptakan untuk memudahkan orang untuk melakukan penetration testing, di desain dengan kemudahan saat penggunaan supaya tidak merepotkan saat eksekusi, pada kebanyakan tools itu sangat melelahkan penggunanya, karena logika sangat kompleks yang membuat penggunaan terasa ribet, apa lagi sebagai pentesting kita butuh fokus terhadap kelemahan system bukan harus terbagi dua karena ribetnya tools, jadi Cyber-Pentest akan sangat memudahkan saat kalian berselancar.
+Cyber-Pentest was created to make it easier for people to do penetration testing, designed with ease of use so that it is not troublesome during execution, most tools are very tiring for users, because the logic is very complex which makes use feel complicated, what's more as pentesters we need to focus on system weaknesses rather than having to be divided into two because of the complexity of the tools, so Cyber-Pentest will make it very easy for you when surfing.
 
-Baca disini untuk tau apa yang membuatnya mudah: [[Question]]
+Read here to find out what makes it easy: [[Question]]
 
 ## Modules
-Untuk saat ini module yang tersedia sangat terbatas, karena saya masih fokus dengan logikanya supaya benar-benar optimal dan stabil saat di gunakan. Mungkin untuk module tambahan akan ada satu per satu nantinya di masa mendatang, karena saya sekarang masih bekerja sendirian untuk mengembangkan Cyber-Pentest.
+Currently, the available modules are very limited, as I'm still focusing on the logic to ensure they're truly optimal and stable. Additional modules will likely be added one by one in the future, as I'm currently working alone on Cyber-Pentest development.
 
-Jika dari kalian ingin membagikan module untuk Cyber-Pentest juga bisa kok, kalian bisa baca panduan di [Contribute](https://github.com/Proot9/Cyber-Pentest/blob/main/CONTRIBUTING.md) untuk mengetahui cara melakukannya.
+If you want to share the module for Cyber-Pentest, you can also do that, you can read the guide at [Contribute](https://github.com/Proot9/Cyber-Pentest/blob/main/CONTRIBUTING.md) to find out how to do it.
 
-Terima kasih😊
+Thank you😊
