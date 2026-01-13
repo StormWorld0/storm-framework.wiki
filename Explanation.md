@@ -1,5 +1,5 @@
 # Cyber-Pentest Explained
-Cyber-Pentest di ciptakan untuk memudahkan orang untuk melakukan penetration testing, di desain dengan kemudahan saat penggunaan supaya tidak merepotkan saat eksekusi, pada kebanyakan tools itu sangat melelahkan penggunanya karena logika sangat kompleks yang membuat penggunaan terasa ribet, apa lagi sebagai pentesting kita butuh fokus terhadap kelamahan system bukan harus terbagi dua karena ribetnya tools, jadi Cyber-Pentest akan sangat memudahkan saat kalian berselancar.
+Cyber-Pentest di ciptakan untuk memudahkan orang untuk melakukan penetration testing, di desain dengan kemudahan saat penggunaan supaya tidak merepotkan saat eksekusi, pada kebanyakan tools itu sangat melelahkan penggunanya, karena logika sangat kompleks yang membuat penggunaan terasa ribet, apa lagi sebagai pentesting kita butuh fokus terhadap kelemahan system bukan harus terbagi dua karena ribetnya tools, jadi Cyber-Pentest akan sangat memudahkan saat kalian berselancar.
 
 
 ### Modules
