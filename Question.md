@@ -27,4 +27,4 @@ Can only Python language contribute?
 
 The answer is absolutely possible, Python is the core language of Cyber-Pentest, so if you want to contribute, you can, whether it's just reporting bugs, adding modules, adding features, etc. For contributors, the door is wide open and ready to accept everyone, even if they only know Python.
 
-Here is a link to the guide: [Contribute](https://github.com/Proot9/Cyber-Pentest/blob/main/CONTRIBUTING.md)
+Here is a link to the guide: [Contribute](https://github.com/storm-os/Cyber-Pentest/blob/main/CONTRIBUTING.md)
