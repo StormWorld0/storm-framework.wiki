@@ -1,5 +1,5 @@
 # Specific questions
-I thought you might be wondering why Cyber-Pentest's folder structure is similar to MSF, etc.
+I thought you might be wondering why Storm-Framework folder structure is similar to MSF, etc.
 I'll explain in as much detail as possible why this is the case!
 
 ### 1. Structure
@@ -15,16 +15,16 @@ I made all of this for the convenience of users including me, you will definitel
 ### 3. Language Tools
 Why is Python the main language used?
 
-Python is a very popular, easy-to-read, and fast language. Many people only know Python, which is great for reviewing code, and contributing to it is also very possible. Python is a very flexible language, especially for tools like Cyber-Pentest.
+Python is a very popular, easy-to-read, and fast language. Many people only know Python, which is great for reviewing code, and contributing to it is also very possible. Python is a very flexible language, especially for tools like Storm-Framework.
 
 ### 4. Update Tools
 Maybe you think that every time there is a new version update, you have to reinstall it.??
 
-I even removed it, if there is a new version update then every time you run Cyber-Pentest a notification will automatically appear in the banner and you just follow the instructions in the notification later it will update automatically😋.
+I even removed it, if there is a new version update then every time you run Storm-Framework a notification will automatically appear in the banner and you just follow the instructions in the notification later it will update automatically😋.
 
 ### 5. Contributing
 Can only Python language contribute?
 
-The answer is absolutely possible, Python is the core language of Cyber-Pentest, so if you want to contribute, you can, whether it's just reporting bugs, adding modules, adding features, etc. For contributors, the door is wide open and ready to accept everyone, even if they only know Python.
+The answer is absolutely possible, Python is the core language of Storm-Framework, so if you want to contribute, you can, whether it's just reporting bugs, adding modules, adding features, etc. For contributors, the door is wide open and ready to accept everyone, even if they only know Python.
 
-Here is a link to the guide: [Contribute](https://github.com/storm-os/Cyber-Pentest/blob/main/CONTRIBUTING.md)
+Here is a link to the guide: [Contribute](https://github.com/storm-os/storm-framework/blob/main/CONTRIBUTING.md)
