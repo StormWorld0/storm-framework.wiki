@@ -6,6 +6,6 @@ Read here to find out what makes it easy: [[Question]]
 ## Modules
 Currently, the available modules are very limited, as I'm still focusing on the logic to ensure they're truly optimal and stable. Additional modules will likely be added one by one in the future, as I'm currently working alone on Storm-Framework development.
 
-If you want to share the module for Storm-Framework, you can also do that, you can read the guide at [Contribute](https://github.com/STORM-CORP/storm-framework/blob/main/CONTRIBUTING.md) to find out how to do it.
+If you want to share the module for Storm-Framework, you can also do that, you can read the guide at [Contribute](https://github.com/StormWorld0/storm-framework/blob/main/CONTRIBUTING.md) to find out how to do it.
 
 Thank you😊
