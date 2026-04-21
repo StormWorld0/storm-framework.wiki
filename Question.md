@@ -25,6 +25,6 @@ I even removed it, if there is a new version update then every time you run Stor
 ### 5. Contributing
 Can only Python language contribute?
 
-The answer is absolutely possible, Python is the core language of Storm-Framework, so if you want to contribute, you can, whether it's just reporting bugs, adding modules, adding features, etc. For contributors, the door is wide open and ready to accept everyone, even if they only know Python.
+Actually, it's not just Python, you can add modules with other languages, because now there is an evolution where Storm is already using several compiled languages to cover specific shortcomings that Python itself may not be able to do.
 
 Here is a link to the guide: [Contribute](https://github.com/StormWorld0/storm-framework/blob/main/CONTRIBUTING.md)
